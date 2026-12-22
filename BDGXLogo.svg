@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="194.33986mm"
+   height="53.533916mm"
+   viewBox="0 0 194.33986 53.533916"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="BDGXLogo.svg"
+   inkscape:export-filename="BDGXLogo.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title47">Balloon Dodge GX logo</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1"
+     inkscape:cx="375"
+     inkscape:cy="165.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="1171"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient46"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#707070;stop-opacity:1;"
+         offset="0"
+         id="stop47" />
+      <stop
+         style="stop-color:#b3b3b3;stop-opacity:1;"
+         offset="1"
+         id="stop46" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient43"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffb6b6;stop-opacity:1;"
+         offset="0.22222224"
+         id="stop43" />
+      <stop
+         style="stop-color:#f39f9f;stop-opacity:1;"
+         offset="0.6509434"
+         id="stop45" />
+      <stop
+         style="stop-color:#b35555;stop-opacity:1;"
+         offset="1"
+         id="stop44" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient4"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#e6e6e6;stop-opacity:1;"
+         offset="0"
+         id="stop4" />
+      <stop
+         style="stop-color:#a0a0a0;stop-opacity:1;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient2"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff8080;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#920000;stop-opacity:1;"
+         offset="0.66618496"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient3"
+       x1="92.83017"
+       y1="81.983864"
+       x2="92.648079"
+       y2="94.869453"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(3.1993719,-0.33767045)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="linearGradient5"
+       x1="147.51631"
+       y1="87.239876"
+       x2="147.39471"
+       y2="91.07515"
+       gradientUnits="userSpaceOnUse" />
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter42"
+       x="-0.030828113"
+       y="-0.24777493"
+       width="1.0482174"
+       height="1.6615038">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         id="feFlood41" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="0.619195"
+         id="feGaussianBlur41" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="-2.307692"
+         dy="2.000000"
+         id="feOffset41" />
+      <feComposite
+         result="comp1"
+         operator="in"
+         in="flood"
+         in2="offset"
+         id="feComposite41" />
+      <feComposite
+         result="comp2"
+         operator="over"
+         in="SourceGraphic"
+         in2="comp1"
+         id="feComposite42" />
+    </filter>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient43"
+       id="radialGradient44"
+       cx="21.497395"
+       cy="63.0783"
+       fx="21.497395"
+       fy="63.0783"
+       r="12.644797"
+       gradientTransform="matrix(1,0,0,0.92938051,0,4.7108899)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient46"
+       id="linearGradient47"
+       x1="189.14488"
+       y1="55.900459"
+       x2="189.14488"
+       y2="82.209602"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-8.6057075,-57.723983)">
+    <rect
+       style="fill:#008080;fill-opacity:1;stroke:none;stroke-width:2.80001;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+       id="rect42"
+       width="2.7951481"
+       height="2.7951481"
+       x="94.514618"
+       y="73.955078"
+       rx="0"
+       ry="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.46968px;line-height:0.8;font-family:'Bauhaus 93';-inkscape-font-specification:'Bauhaus 93, ';writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#7d1b1b;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       x="37.814529"
+       y="77.226524"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="fill:#98ffff;fill-opacity:1;stroke:#008080;stroke-width:2.8;stroke-dasharray:none;paint-order:stroke fill markers"
+         x="37.814529"
+         y="77.226524">STCGbluewave/PolyPixelGaming presents</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.9389px;line-height:0.8;font-family:Elephant;-inkscape-font-specification:Elephant;writing-mode:lr-tb;direction:ltr;fill:#ff8080;stroke:#800000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+       x="57.54171"
+       y="68.137207"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="stroke-width:3"
+         x="57.54171"
+         y="68.137207" /></text>
+    <g
+       id="g43"
+       transform="translate(14.03165,0.93544335)">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16.026px;line-height:0.8;font-family:Elephant;-inkscape-font-specification:Elephant;writing-mode:lr-tb;direction:ltr;fill:url(#linearGradient3);stroke:#800000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers;filter:url(#filter42)"
+         x="10.220413"
+         y="94.016449"
+         id="text2"
+         transform="matrix(0.92187896,-0.03856315,0.04529658,1.0828463,0,0)"><tspan
+           sodipodi:role="line"
+           id="tspan2"
+           style="fill:url(#linearGradient3);stroke-width:3;stroke-dasharray:none"
+           x="10.220413"
+           y="94.016449">BALLOON DODGE</tspan></text>
+      <g
+         id="g42">
+        <rect
+           style="fill:url(#linearGradient5);stroke:#666666;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+           id="rect3"
+           width="41.892971"
+           height="9.943469"
+           x="125.98989"
+           y="84.803429"
+           rx="0.76209295"
+           ry="0.68309551"
+           transform="rotate(4.9522198)" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:15.008px;line-height:0.8;font-family:'Liberation Sans Narrow';-inkscape-font-specification:'Liberation Sans Narrow Condensed';writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:none;stroke-width:9.11622;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers"
+           x="118.02406"
+           y="106.33534"
+           id="text4"
+           transform="matrix(1.1722568,0.11761587,-0.08431679,0.84459567,0,0)"><tspan
+             sodipodi:role="line"
+             id="tspan4"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:condensed;font-family:'Liberation Sans Narrow';-inkscape-font-specification:'Liberation Sans Narrow Bold Condensed';stroke-width:9.11622"
+             x="118.02406"
+             y="106.33534">gx</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g45"
+       transform="rotate(-15.196683,40.737809,61.422239)">
+      <path
+         id="rect44"
+         style="fill:#b35555;fill-opacity:1;stroke:#800000;stroke-width:2.56103;stroke-linecap:round;paint-order:stroke fill markers"
+         d="m 15.444501,77.145525 h 7.895934 l 1.315989,4.19436 H 14.179126 Z"
+         sodipodi:nodetypes="ccccc" />
+      <ellipse
+         style="fill:url(#radialGradient44);fill-opacity:1;stroke:#800000;stroke-width:2.80001;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+         id="path43"
+         cx="19.049999"
+         cy="66.708069"
+         rx="11.244792"
+         ry="10.351823" />
+    </g>
+    <path
+       style="fill:url(#linearGradient47);stroke:#4d4d4d;stroke-width:2.51642;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 177.87531,59.810061 5.66718,18.217362 15.98333,-12.25988 z"
+       id="path46" />
+    <ellipse
+       style="fill:#b3b3b3;fill-opacity:1;stroke:#4d4d4d;stroke-width:2.80001;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path45"
+       cx="198.29187"
+       cy="14.391036"
+       rx="13.470385"
+       ry="2.4789248"
+       transform="rotate(14.398687)" />
+  </g>
+  <metadata
+     id="metadata47">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Balloon Dodge GX logo</dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by/4.0/" />
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>STCGbluewave</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:publisher>
+          <cc:Agent>
+            <dc:title>PolyPixelGaming</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:description>btw, polypixelgaming and stcgbluewave are the same, just different brands! PolyPixelGaming is from itch.io, while STCGbluewave is universial!</dc:description>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
