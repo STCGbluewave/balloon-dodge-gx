@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://5vwcblva253t"]
+
+[ext_resource type="Script" uid="uid://b21uu7222jp7o" path="res://title_screen.gd" id="1_ig5kc"]
+[ext_resource type="Texture2D" uid="uid://cgmt8t8pdpk3c" path="res://BDGXLogo.png" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Node2D" unique_id=422341805]
+scale = Vector2(0.83, 0.83)
+script = ExtResource("1_ig5kc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=366362875]
+offset_left = -130.0
+offset_right = 894.0
+offset_bottom = 576.0
+color = Color(0.8117647, 1, 1, 1)
+
+[node name="BdgxLogo" type="Sprite2D" parent="." unique_id=259452046]
+position = Vector2(384, 150)
+scale = Vector2(0.83415854, 0.8341584)
+texture = ExtResource("1_v6p8y")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1568850786]
+position = Vector2(384, 288)
+
+[node name="Button" type="Button" parent="." unique_id=1969447389]
+offset_left = 180.63861
+offset_top = 329.0
+offset_right = 590.3614
+offset_bottom = 452.0
+theme_override_font_sizes/font_size = 50
+text = "Play (press 2)"
+
+[node name="Label" type="Label" parent="." unique_id=703378348]
+offset_left = 89.0
+offset_top = 463.0
+offset_right = 129.0
+offset_bottom = 486.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "Version 0.1"
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

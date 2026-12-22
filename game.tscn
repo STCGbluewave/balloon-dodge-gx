@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bmdg2qbn4utsf" path="res://spike.tscn" id="2_e2o6t"]
 
 [node name="Game" type="Node2D" unique_id=992016707]
+scale = Vector2(0.83, 0.83)
 script = ExtResource("1_feb5d")
 
 [node name="Background" type="ColorRect" parent="." unique_id=67478170]

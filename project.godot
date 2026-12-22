@@ -18,11 +18,12 @@ config/features=PackedStringArray("4.9")
 boot_splash/bg_color=Color(0.088573046, 0.2182395, 0.27499998, 1)
 boot_splash/stretch_mode=0
 config/icon="uid://caa343t1jod3m"
+run/hdr/request_hdr_output=false
 
 [display]
 
-window/size/viewport_width=768
-window/size/viewport_height=576
+window/size/viewport_width=640
+window/size/viewport_height=480
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
