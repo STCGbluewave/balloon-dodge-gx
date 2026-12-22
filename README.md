@@ -1,6 +1,6 @@
-# **Balloon Dodge GX**
+# **Balloon Dodge GX** 
 
-Dodge Spikes On Wii Now!
+Dodge Spikes On Wii Now! _more features coming soon.._
 
 ![BalloonDodgeGX Logo](https://github.com/STCGbluewave/balloon-dodge-gx/blob/main/BDGXLogo.png)
 
