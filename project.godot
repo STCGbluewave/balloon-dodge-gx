@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Balloon Dodge GX"
-config/description="Dodge Stuff On Wii Now!"
+config/description="Dodge Spikes On Wii Now!"
+config/version="0.1.0"
+run/main_scene="uid://5vwcblva253t"
 config/features=PackedStringArray("4.9")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.088573046, 0.2182395, 0.27499998, 1)
+boot_splash/stretch_mode=0
+config/icon="uid://caa343t1jod3m"
 
 [display]
 

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Balloon Dodge GX</name>
+  <coder>STCGbluewave PolyPixelGaming</coder>
+  <version>1.0.0</version>
+  <short_description>Dodge Spikes on Wii Now!</short_description>
+  <long_description>Dodge Spikes on Wii Now!
+Made with Godot/Wiidot
+Wiidot by wiidev87, thanks to them for making part of this possible on Wii!</long_description>
+  <ahb_access/>
+</app>

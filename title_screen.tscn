@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://5vwcblva253t"]
 
 [ext_resource type="Texture2D" uid="uid://cgmt8t8pdpk3c" path="res://BDGXLogo.png" id="1_v6p8y"]
+[ext_resource type="Script" uid="uid://cr77q4k07u7sn" path="res://pressplaybutton.gd" id="2_ak2if"]
 
 [node name="TitleScreen" type="Node2D" unique_id=422341805]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=366362875]
+[node name="Background" type="ColorRect" parent="." unique_id=366362875]
 offset_left = -130.0
 offset_right = 894.0
 offset_bottom = 576.0
@@ -25,6 +26,7 @@ offset_right = 567.0
 offset_bottom = 452.0
 theme_override_font_sizes/font_size = 50
 text = "Play"
+script = ExtResource("2_ak2if")
 
 [node name="Label" type="Label" parent="." unique_id=703378348]
 offset_left = 89.0
@@ -34,3 +36,5 @@ offset_bottom = 486.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 text = "Version 0.1"
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

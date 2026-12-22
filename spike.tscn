@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bmdg2qbn4utsf"]
+
+[ext_resource type="Script" uid="uid://c16v8j2mvxcrw" path="res://spike_behaviour.gd" id="1_7k7bx"]
+[ext_resource type="Texture2D" uid="uid://caa343t1jod3m" path="res://ImageAssets/ItemAssets/Spike.png" id="1_8ryga"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7k7bx"]
+size = Vector2(100, 92)
+
+[node name="Spike" type="Area2D" unique_id=924528917]
+script = ExtResource("1_7k7bx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1044769427]
+texture = ExtResource("1_8ryga")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=955349711]
+shape = SubResource("RectangleShape2D_7k7bx")
+debug_color = Color(1, 0, 0, 0.41960785)

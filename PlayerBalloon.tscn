@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bvbanllxicm1x"]
+
+[ext_resource type="Texture2D" uid="uid://btfn2nyfjevuf" path="res://ImageAssets/BalloonAssets/Idle.png" id="1_cs4ho"]
+[ext_resource type="Script" uid="uid://b7jjpe3l7xrdl" path="res://player_balloon.gd" id="1_gclvv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gclvv"]
+size = Vector2(95, 110)
+
+[node name="PlayerBalloon" type="Area2D" unique_id=1237102226]
+script = ExtResource("1_gclvv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=471728205]
+texture = ExtResource("1_cs4ho")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1006958884]
+position = Vector2(-0.5, 1)
+shape = SubResource("RectangleShape2D_gclvv")
